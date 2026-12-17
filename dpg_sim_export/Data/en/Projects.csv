@@ -35,39 +35,75 @@ P32,Essential support only,"We don't have enough resources for the full scale su
 P33,Phone and email customer support,We will conduct a customer support via both phone and email.
 P34,Support with LiveOPS,"We will not only make a support up and running, but also establish regular events and activities for our clients (LiveOPS)."
 P35,Outsourced support,We no need our team to make a customer support. Let's hire an outsource company to make it for us!
-P36,"Quick online search","Read news about lost hikers and look at a few trail maps. Fast, but shallow."
-P37,"Talk to rescuers","Visit the mountain rescue base. Ask: why do searches take so long? What do you need?"
-P38,"Study trails and weather","Collect open data on trails, snow and weather. Learn how GPS trackers work offline."
-P39,"Full mountain research","Rescuers, hikers, families of lost people and open data. You know the problem from every side."
-P40,"Paper SOS mockup","A simple clickable mockup of an SOS button. Ugly, but it shows the idea."
-P41,"Route sharing bot","A Telegram bot where hikers leave their route and return time. Rescuers can see it."
-P42,"GPS tracker prototype","A cheap GPS tracker sends a hiker's position to a test server. It works, but nobody sees it."
-P43,"Working SOS MVP","Tracker, server and rescue map work together. A test SOS reaches real rescuers."
-P44,"Mission only","Everyone knows why we are here: every lost person must be found alive."
-P45,"Values and strategy","Values: open, fast, honest. Strategy: popular trails first, high mountains later."
-P46,"Values and mission","Your team has a purpose and clear values to make hard decisions during a search."
+P_SH_01,AI Market Scan,"Use AI to draft a market overview, then check its claims against public sources."
+P_SH_02,Listen to Learners,Interview employees and nonprofit trainers about barriers to practical learning.
+P_SH_03,Buyer Discovery,Ask training managers which problems would justify a paid hosting contract.
+P_SH_04,Study Both Sides,"Compare learner needs, buyer needs, and technical constraints before choosing a small scope."
+P_SH_05,Prompt a Small Demo,Generate one course flow with AI and review it before showing a local demo.
+P_SH_06,Run a Manual Pilot,Deliver lessons manually while testing whether organizations value the service.
+P_SH_07,Build the Tenant Boundary,Prototype separate organization workspaces and verify access with synthetic accounts.
+P_SH_08,Review a Working Prototype,"Use AI for routine code, then review the learner flow and core access rules."
+P_SH_09,Keep a Tiny Team,Write a short mission and retain a small team with a limited delivery scope.
+P_SH_10,Create a Review Charter,Assign an owner to each module and agree how AI-generated changes will be reviewed.
+P_SH_11,Bring Trainers into Planning,Invite learning specialists to shape the roadmap and review course usability.
+P_SH_12,Prepare a Shared Playbook,"Document the mission, review rules, and roadmap so new contributors can participate."
+P_SH_13,Test with Synthetic Accounts,Check the core course flow internally using invented learners and organizations.
+P_SH_14,Observe Real Learners,Run a consent-based pilot focused on understandable lessons and accessible navigation.
+P_SH_15,Test Workspace Isolation,"Test roles, organization boundaries, and exports before expanding the pilot."
+P_SH_16,Expand in Small Cohorts,"Test usability, access controls, and recovery with gradually larger pilot groups."
+P_SH_17,Publish a Clear Landing Page,Explain the free self-hosted edition and the paid managed service on one simple page.
+P_SH_18,Offer a Hosted Pilot,Help a small business try managed hosting and discuss a realistic support package.
+P_SH_19,Run an Open Learning Workshop,Invite businesses and nonprofits to try the platform and share learning needs.
+P_SH_20,Compare Two Customer Segments,Test demand with small businesses and nonprofits before committing to a sales strategy.
+P_SH_21,Ship a Small Hosted Service,Build essential courses and progress reports with a simple deployment and backup plan.
+P_SH_22,Make Self Hosting Practical,"Provide an installation guide, a working free deployment, and an export format."
+P_SH_23,Harden Managed Hosting,"Focus on access tests, monitoring, and restore drills for customer workspaces."
+P_SH_24,Review and Document the Core,"Review generated modules, test core flows, and document both deployment options."
+P_SH_25,Prepare the Essential Evidence,"Compile the open license, public repository, learning purpose, and data handling notes."
+P_SH_26,Ask for Community Review,Invite an external reader to check whether the evidence matches the published product.
+P_SH_27,Check Rights and Data Practices,"Review dependency notices, sample content permissions, and the use of synthetic demo data."
+P_SH_28,Prepare a Complete Evidence Pack,"Check the application guidance and document openness, usefulness, accessibility, and safeguards."
+P_SH_29,Release to a Small Cohort,Open a limited launch with a clear support channel and a manageable customer queue.
+P_SH_30,Demonstrate the Learning Flow,Show an honest live demo to training managers and explain the hosting options.
+P_SH_31,Rehearse a Safe Rollout,"Check backups, rollback instructions, and workspace access before inviting more customers."
+P_SH_32,Coordinate a Public Launch,"Prepare a tested release, contributor guide, learner documentation, and launch workshop."
+P_SH_33,Maintain the Essentials,Fix critical issues and publish known limits while keeping support promises small.
+P_SH_34,Sell Managed Support,Offer hosting and response-time packages while keeping the usable software open.
+P_SH_35,Grow a Maintainer Community,Run contributor onboarding and help nonprofits maintain their own installations.
+P_SH_36,Balance Service and Stewardship,"Plan support rotation, documentation work, and public roadmap discussions together."
+P36,Quick online search,"Read news about lost hikers and look at a few trail maps. Fast, but shallow."
+P37,Talk to rescuers,Visit the mountain rescue base. Ask: why do searches take so long? What do you need?
+P38,Study trails and weather,"Collect open data on trails, snow and weather. Learn how GPS trackers work offline."
+P39,Full mountain research,"Rescuers, hikers, families of lost people and open data. You know the problem from every side."
+P40,Paper SOS mockup,"A simple clickable mockup of an SOS button. Ugly, but it shows the idea."
+P41,Route sharing bot,A Telegram bot where hikers leave their route and return time. Rescuers can see it.
+P42,GPS tracker prototype,"A cheap GPS tracker sends a hiker's position to a test server. It works, but nobody sees it."
+P43,Working SOS MVP,"Tracker, server and rescue map work together. A test SOS reaches real rescuers."
+P44,Mission only,Everyone knows why we are here: every lost person must be found alive.
+P45,Values and strategy,"Values: open, fast, honest. Strategy: popular trails first, high mountains later."
+P46,Values and mission,Your team has a purpose and clear values to make hard decisions during a search.
 P47,"Mission, values and strategy","Your team knows why, how and what to do first. Ready for summer and winter."
-P48,"Test inside the team","The team tests SOS on a short city park trail. Quick and cheap."
-P49,"Test with one hiking club","Fifty hikers from one club use the app on real trails for a month."
-P50,"Real season test","Publish the app before the summer season and see what happens on busy trails."
-P51,"Step-by-step testing","One trail, then one gorge, then the whole mountain area. Each step is bigger and safer."
-P52,"Simple website","One page: what the app does and how to send SOS."
-P53,"Hiking communities","Instagram, Telegram chats of hiking clubs and posters at trail starts."
-P54,"Website and social media","Social media brings hikers, the website explains how SOS works."
-P55,"Full safety campaign","Website, social media, school lessons, ski resorts and tour companies. Everyone hears about you."
-P56,"Single server","One small server is enough for now. Cheap, but if it fails during a search, SOS stops."
-P57,"Cloud infrastructure","Cloud servers grow when many hikers use the app on weekends."
-P58,"Backup servers","Two servers in different cities. If one goes down, the other keeps SOS working."
-P59,"DevOps team","A team that watches the system day and night, in every season."
-P60,"Apply by yourself","Prepare the documents and submit the app to the DPG registry alone."
-P61,"Ask the DPG office for help","Work together with the DPG office to prepare a strong application."
-P62,"Check SDG 11 only","You check that the app makes communities safer. The other indicators? Maybe later."
-P63,"Full DPG checklist","Open license, privacy, do no harm, documentation... You prepare all 9 indicators."
-P64,"Release campaign","The whole team works on the release campaign before the summer season."
-P65,"Launch event with rescuers","A public launch at the rescue base with a live SOS demo."
-P66,"Fix the main issues","Not enough time for everything, so you fix only the most important bugs."
-P67,"Full release preparation","Every detail is checked: SOS, maps, languages, servers. It takes time."
-P68,"Basic support","Only the most important questions get answers. The team is small."
-P69,"Hotline and email","Hikers and families can call or write if something does not work."
-P70,"Support and safety lessons","Support plus free mountain safety lessons for schools and hiking clubs."
-P71,"Outsourced support","A call center answers users. You focus on the app."
+P48,Test inside the team,The team tests SOS on a short city park trail. Quick and cheap.
+P49,Test with one hiking club,Fifty hikers from one club use the app on real trails for a month.
+P50,Real season test,Publish the app before the summer season and see what happens on busy trails.
+P51,Step-by-step testing,"One trail, then one gorge, then the whole mountain area. Each step is bigger and safer."
+P52,Simple website,One page: what the app does and how to send SOS.
+P53,Hiking communities,"Instagram, Telegram chats of hiking clubs and posters at trail starts."
+P54,Website and social media,"Social media brings hikers, the website explains how SOS works."
+P55,Full safety campaign,"Website, social media, school lessons, ski resorts and tour companies. Everyone hears about you."
+P56,Single server,"One small server is enough for now. Cheap, but if it fails during a search, SOS stops."
+P57,Cloud infrastructure,Cloud servers grow when many hikers use the app on weekends.
+P58,Backup servers,"Two servers in different cities. If one goes down, the other keeps SOS working."
+P59,DevOps team,"A team that watches the system day and night, in every season."
+P60,Apply by yourself,Prepare the documents and submit the app to the DPG registry alone.
+P61,Ask the DPG office for help,Work together with the DPG office to prepare a strong application.
+P62,Check SDG 11 only,You check that the app makes communities safer. The other indicators? Maybe later.
+P63,Full DPG checklist,"Open license, privacy, do no harm, documentation... You prepare all 9 indicators."
+P64,Release campaign,The whole team works on the release campaign before the summer season.
+P65,Launch event with rescuers,A public launch at the rescue base with a live SOS demo.
+P66,Fix the main issues,"Not enough time for everything, so you fix only the most important bugs."
+P67,Full release preparation,"Every detail is checked: SOS, maps, languages, servers. It takes time."
+P68,Basic support,Only the most important questions get answers. The team is small.
+P69,Hotline and email,Hikers and families can call or write if something does not work.
+P70,Support and safety lessons,Support plus free mountain safety lessons for schools and hiking clubs.
+P71,Outsourced support,A call center answers users. You focus on the app.
